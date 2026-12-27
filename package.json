@@ -85,5 +85,10 @@
     "setupFiles": [
       "<rootDir>/src/__tests__/setup.ts"
     ]
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
